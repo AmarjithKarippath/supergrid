@@ -97,3 +97,12 @@ and (by default) it's on AC power.
 - **Auth** is anonymous bearer tokens in the Keychain. Add Sign in with Apple before launch.
 - **Scale:** one Durable Object holds every connection. Shard by region or tier when needed.
 - **Distribution:** sign with a Developer ID, notarize, ship a DMG, add Sparkle for updates.
+
+## Landing page
+
+`site/` is served by Cloudflare Workers (static assets) at https://supergrid.app:
+
+```bash
+cd site
+npx wrangler deploy
+```

@@ -1,0 +1,17 @@
+{
+  // SuperGrid landing page: static files served by Cloudflare Workers at supergrid.app.
+  // Deploy from this folder with `npx wrangler deploy`.
+  "name": "supergrid-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "single-page-application"
+  },
+  "routes": [
+    { "pattern": "supergrid.app", "custom_domain": true },
+    { "pattern": "www.supergrid.app", "custom_domain": true }
+  ],
+  "workers_dev": false,
+  "preview_urls": false
+}
